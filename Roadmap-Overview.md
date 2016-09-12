@@ -15,8 +15,6 @@ TODO(anonimal):
 |--------------------------------|---------------|-------------|
 | [[SSU refactoring]]            |  EinMByte     |  ?          |
 | [[NTCP refactoring]]           |  ?            |  ?          |
-| [[Client API]]                 |  EinMByte     |  ?          |
-| [[Core API]]                   |  EinMByte     |  ?          |
 | [[Client fixes/features]]      |  anonimal     |  ?          |
 | [[Core fixes/features]]        |  anonimal     |  ?          |
 | [[Quality Assurance]]          |  anonimal     |  ?          |
