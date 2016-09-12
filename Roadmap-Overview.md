@@ -17,7 +17,6 @@ TODO(anonimal):
 | [[NTCP refactoring]]           |  ?            |  ?          |
 | [[Client API]]                 |  EinMByte     |  ?          |
 | [[Core API]]                   |  EinMByte     |  ?          |
-| [[NTCP2 implementation|NTCP2]] |  ?            |  ?          |
 | [[Client fixes/features]]      |  anonimal     |  ?          |
 | [[Core fixes/features]]        |  anonimal     |  ?          |
 | [[Quality Assurance]]          |  anonimal     |  ?          |
