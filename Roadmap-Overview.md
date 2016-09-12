@@ -13,8 +13,6 @@ TODO(anonimal):
 
 | Topic                          | Main assignee | ETA         |
 |--------------------------------|---------------|-------------|
-| [[SSU refactoring]]            |  EinMByte     |  ?          |
-| [[NTCP refactoring]]           |  ?            |  ?          |
 | [[Client fixes/features]]      |  anonimal     |  ?          |
 | [[Core fixes/features]]        |  anonimal     |  ?          |
 | [[Quality Assurance]]          |  anonimal     |  ?          |
