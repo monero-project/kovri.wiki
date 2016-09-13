@@ -16,7 +16,7 @@
 
 | Notes |
 |-------|
-||
+| Issues not resolved by this release should be re-tagged for next release |
 ---------------
 ### 0.1.1-alpha
 
@@ -26,9 +26,10 @@
 
 | Goals |
 |-------|
-| Resolve milestone issues |
+| [Resolve milestone issues](https://github.com/monero-project/kovri/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.1.1-alpha) |
 | Quality Assurance review |
 
 | Notes |
 |-------|
 | Intended to be released for 33C3 |
+| Issues not resolved by this release should be re-tagged for next release |
