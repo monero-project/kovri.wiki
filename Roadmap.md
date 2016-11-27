@@ -1,14 +1,15 @@
 ## Releases
 
 - All dates and release versions are currently tentative
-- Starting in January, we should consider nightly builds and 8-10 week releases
+- Starting in December 2016, we will focus on nightly builds
+- In 2017, we should consider 8-10 week releases
 
 ---------------
 ### 0.1.0-alpha
 
 | Target date range |
 |-------------------|
-| 2016.12.01 - 2016.12.14 |
+| 2017 |
 
 | Goals |
 |-------|------|
@@ -16,14 +17,13 @@
 
 | Notes |
 |-------|
-| Intended to be released for 33C3 |
 | Issues not resolved by this release should be re-tagged for next release |
 ---------------
 ### 0.1.1-alpha
 
 | Target date range |
 |-------------------|
-| January, 2017 |
+| 2017 |
 
 | Goals |
 |-------|
@@ -38,7 +38,7 @@
 
 | Target date range |
 |-------------------|
-| March, 2017 or earlier if needed|
+| 2017 |
 
 | Goals |
 |-------|
